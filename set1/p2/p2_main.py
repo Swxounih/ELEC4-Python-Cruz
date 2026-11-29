@@ -1,6 +1,12 @@
+#Armel Meinard Y. Cruz  
+#IV BSIT B
+#P2 modules
+#11/22/2026
 
-import student_utils
-from student_utils import calculate_average
+
+
+import p2_student_utils
+from p2_student_utils import calculate_average
 from datetime import datetime
 
 grades = []
@@ -19,9 +25,9 @@ for i in range(number_of_subjects):
 
 # Using imported functions
 average = calculate_average(grades)
-status = student_utils.determine_status(grades)
-highest = student_utils.get_highest_grade(grades)
-lowest = student_utils.get_lowest_grade(grades)
+status = p2_student_utils.determine_status(grades)
+highest = p2_student_utils.get_highest_grade(grades)
+lowest = p2_student_utils.get_lowest_grade(grades)
 
 # Using built-in datetime module
 report_date = datetime.now()
