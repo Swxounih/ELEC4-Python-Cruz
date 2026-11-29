@@ -1,8 +1,10 @@
-
-# p1_grade_calculator.py
-
+#Armel Meinard Y. Cruz  
+#IV BSIT B
+#p1_grade_calculator.py
+#11/19/2026
 
 grades = []
+
 
 
 # 1. Accept student's grades
