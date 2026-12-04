@@ -1,0 +1,9 @@
+12345|John Doe|CS101|85.50
+67890|Jane Smith|CS102|92.00
+2024-0001|Juan Dela Cruz|BSCS-3A|91.50
+2024-0001|Juan Dela Cruz|BSCS-3A|91.50
+2024-0001|Juan Dela Cruz|BSCS-3A|91.50
+23-ln-4927|Armel Meinard|Block D|1.00
+1234|Armel|Block C|89.00
+13221|Armel Meinard|Gblock|23.00
+
