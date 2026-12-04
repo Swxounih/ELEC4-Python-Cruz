@@ -23,7 +23,7 @@ for i in range(number_of_subjects):
 
 # Using imported functions
 average = calculate_average(grades)
-status = p2_student_utils.determine_status(average)
+status = p2_student_utils.determine_status(grades)
 highest = p2_student_utils.get_highest_grade(grades)
 lowest = p2_student_utils.get_lowest_grade(grades)
 
