@@ -3,8 +3,6 @@
 #P2 modules
 #11/22/2026
 
-
-
 import p2_student_utils
 from p2_student_utils import calculate_average
 from datetime import datetime
