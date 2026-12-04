@@ -1,8 +1,3 @@
-# Armel Meinard Y. Cruz
-# IV-BSIT-B
-# Activity: P4 - Exception Handling
-# Date: November 29,2026
-
 
 def division():
     print("\n[ DIVISION ]")
@@ -38,7 +33,6 @@ def open_file():
         print("Error: File not found.")
 
     else:
-        print(f"\nFile: {filename}")
         print("\nFile Contents:")
         print(content)
 

@@ -3,6 +3,8 @@
 #P2 modules
 #11/22/2026
 
+
+
 import p2_student_utils
 from p2_student_utils import calculate_average
 from datetime import datetime
@@ -23,7 +25,7 @@ for i in range(number_of_subjects):
 
 # Using imported functions
 average = calculate_average(grades)
-status = p2_student_utils.determine_status(average)
+status = p2_student_utils.determine_status(grades)
 highest = p2_student_utils.get_highest_grade(grades)
 lowest = p2_student_utils.get_lowest_grade(grades)
 
