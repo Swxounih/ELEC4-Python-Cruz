@@ -46,7 +46,7 @@ def remove_student():
 
 def search_student():
     keyword = input("Enter name to search: ").strip().lower()
-    results = [student for student in students if keyword in student.lower()]
+    results = [s for s in students if keyword in s.lower()]
 
     if results:
         for i, student in enumerate(results, 1):
