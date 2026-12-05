@@ -1,7 +1,7 @@
 #Armel Meinard Y. Cruz  
 #IV BSIT B
-#p1_grade_calculator.py
-#11/19/2026
+#p5_file_system.py
+#12/4/2026
 
 import os
 
@@ -122,10 +122,8 @@ def update_student(students):
 
     save_students(students, FILE_PATH)
 
-    with open(FILE_PATH, "r", encoding="utf-8") as file:
-        print("\nUpdated Records:")
-        print(file.read())
-
+    print("\nUpdated record:")
+    print_records([record])
 
 def main():
     students = load_students(FILE_PATH)
