@@ -4,7 +4,10 @@
 # p7_classes.py
 # 12/5/2026
 
+import os
 
+def clear_screen():
+    os.system('cls' if os.name == 'nt' else 'clear')
 class Student:
     def __init__(self, student_id, name, age, grade):
         self.student_id = student_id
@@ -52,9 +55,10 @@ class Section:
         self.students.append(student)
 
     def display_section(self):
+        print("\n+++++ SECTION INFORMATION +++++")
         print(f"\nSection: {self.section_name}")
         print(f"Subject: {self.subject.subject_name}")
-
+        print("\n+++++ STUDENT LIST +++++")
         if not self.students:
             print("No students enrolled.")
         else:
@@ -102,11 +106,13 @@ while True:
     choice = input("Enter your choice: ")
 
     if choice == "1":
+        clear_screen()
         section1.display_section()
-
+        
     elif choice == "2":
-        print("\n--- ADD NEW STUDENT ---")
-
+        clear_screen()
+        print("\n+++++ ADD NEW STUDENT +++++")
+        print("Enter the details of the new student:")
         student_id = input("Enter Student ID: ")
 
         if section1.find_student(student_id):
@@ -136,7 +142,8 @@ while True:
             print("Invalid input! Please enter numbers for age and grade.")
 
     elif choice == "3":
-        print("\n--- UPDATE STUDENT INFORMATION ---")
+        print("\n+++++ UPDATE STUDENT INFORMATION +++++")
+        clear_screen()
         section1.display_section()
         print("="*30)
         print("\nEnter the Student ID of the student you want to update:")
@@ -154,19 +161,22 @@ while True:
                     continue
 
                 student.update_info(name, age)
-                print("Student information updated successfully!")
+                print("="*30)
+                print("\nStudent information updated successfully!")
+                student.display_info()
 
             except ValueError:
                 print("Invalid age! Please enter a number.")
 
         else:
             print("Student not found!")
+        
 
     elif choice == "4":
+        clear_screen()
         section1.display_section()
         print("="*30)
-        
-        print("\n--- UPDATE STUDENT GRADE ---")
+        print("\n+++++ UPDATE STUDENT GRADE +++++")
         print("Enter the Student ID of the student whose grade you want to update:")
         student_id = input("Enter Student ID: ")
         student = section1.find_student(student_id)
@@ -174,7 +184,9 @@ while True:
         if student:
             try:
                 new_grade = float(input("Enter New Grade: "))
+                print("="*30)
                 student.update_grade(new_grade)
+                student.display_info()
 
             except ValueError:
                 print("Invalid input! Please enter a number.")
@@ -183,7 +195,9 @@ while True:
             print("Student not found!")
 
     elif choice == "5":
-        print("\n--- SUBJECT INFORMATION ---")
+       
+        clear_screen()
+        print("\n+++++ SUBJECT INFORMATION +++++")
         subject1.display_subject()
 
     elif choice == "6":
